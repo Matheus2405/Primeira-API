@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+</head>
+<body>
+    <h1>Bem vindo cliente</h1>
+    <form th:action="@{/sucesso}" th:object="${base}" method="post">
+        <label>Nome</label>
+            <input type="text" th:field="*{nome}" id="nome" name="nome" required/>
+
+        <label>Idade</label>
+            <input type="Number" th:field="*{idade}" id="Idade" name="Idade" required/>
+
+
+             <button  type="submit">salvar</button>
+
+    </form>
+</body>
+</html>
